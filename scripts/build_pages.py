@@ -129,6 +129,7 @@ def render_doc(spell: dict) -> str:
   <meta property="og:title" content="{title} — Design Spells">
   <meta property="og:description" content="{description}">
   <meta property="og:url" content="{canonical}">
+  <link rel="stylesheet" href="/tokens.css">
   <link rel="stylesheet" href="/spell-pages.css">
 </head>
 <body>

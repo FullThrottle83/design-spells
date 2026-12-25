@@ -7,215 +7,10 @@
    ============================================================ */
 
 /* ------------------------------------------------------------
-   1. Tokens
+   1. Shared tokens loaded via /tokens.css
+   Classic-explorer-only layout & compact type dimensions are
+   scoped to body below (no :root palettes or dark overrides).
    ------------------------------------------------------------ */
-
-:root {
-  color-scheme: light;
-
-  /* Canvas & surfaces — warm chalk, never pure white */
-  --paper:          oklch(0.985 0.002 90);
-  --surface:        oklch(0.995 0.001 90);
-  --surface-hover:  oklch(0.972 0.003 90);
-  --surface-sunken: oklch(0.962 0.004 90);
-
-  /* Rules — stone hairlines */
-  --line:           oklch(0.92 0.005 90);
-  --line-strong:    oklch(0.855 0.008 90);
-
-  /* Ink — deep carbon on the cool side of neutral */
-  --ink:            oklch(0.18 0.01 260);
-  --ink-2:          oklch(0.4 0.012 260);
-  --ink-3:          oklch(0.545 0.012 260);
-  --ink-inverse:    oklch(0.99 0.002 90);
-
-  /* One accent: international orange. Active states, focus rings,
-     the live indicator and nothing else. */
-  --accent:         oklch(0.62 0.22 38);
-  --accent-press:   oklch(0.545 0.21 38);
-  --accent-ink:     oklch(0.99 0.002 90);
-  --accent-wash:    oklch(0.62 0.22 38 / 0.09);
-
-  /* Support semantics — only ever used for browser-support data */
-  --ok:             oklch(0.5 0.11 155);
-  --warn:           oklch(0.58 0.12 75);
-  --no:             oklch(0.52 0.16 27);
-  --ok-wash:        oklch(0.5 0.11 155 / 0.12);
-  --warn-wash:      oklch(0.58 0.12 75 / 0.14);
-  --no-wash:        oklch(0.52 0.16 27 / 0.12);
-
-  /* Code well — follows the theme, no black rectangle in a paper UI */
-  --code-bg:        var(--surface-sunken);
-  --code-line:      var(--line);
-  --code-ink:       var(--ink-2);
-  --tok-tag:        oklch(0.46 0.12 300);
-  --tok-attr:       oklch(0.45 0.1 250);
-  --tok-str:        oklch(0.44 0.1 150);
-  --tok-kw:         oklch(0.46 0.13 330);
-  --tok-prop:       oklch(0.43 0.09 230);
-  --tok-num:        oklch(0.47 0.1 60);
-  --tok-com:        oklch(0.6 0.008 260);
-  --tok-punct:      oklch(0.52 0.008 260);
-
-  /* Scrim & elevation — a hairline first, shadow only where it earns it */
-  --scrim:          oklch(0.18 0.01 260 / 0.44);
-  --shadow-2:       0 1px 2px oklch(0.18 0.01 260 / 0.06),
-                    0 12px 28px -18px oklch(0.18 0.01 260 / 0.28);
-  --shadow-drawer:  -20px 0 48px -28px oklch(0.18 0.01 260 / 0.3);
-
-  /* Type — system stacks only, so the page stays at zero external
-     requests and honours the zero-JS premise. */
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Inter",
-               "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono",
-               "Roboto Mono", Menlo, Consolas, "Liberation Mono", monospace;
-
-  --t-100: 10px;
-  --t-110: 11px;
-  --t-120: 12px;
-  --t-130: 13px;
-  --t-140: 14px;
-  --t-160: 16px;
-  --t-200: 20px;
-  --t-240: 24px;
-  --t-320: 32px;
-
-  --lh-tight: 1.18;
-  --lh-snug:  1.35;
-  --lh-body:  1.55;
-
-  --track-micro: 0.09em;
-  --track-tight: -0.022em;
-
-  /* Shape — drafting-table geometry, no pill soup */
-  --r-1: 2px;
-  --r-2: 4px;
-
-  /* Space — strict 4px grid */
-  --s-1: 4px;
-  --s-2: 8px;
-  --s-3: 12px;
-  --s-4: 16px;
-  --s-5: 20px;
-  --s-6: 24px;
-  --s-8: 32px;
-  --s-10: 40px;
-  --s-12: 48px;
-  --s-16: 64px;
-
-  /* Layout */
-  --shell: 1440px;
-  --pad-x: clamp(16px, 4vw, 48px);
-  --header-h: 56px;
-  --filters-h: 46px;
-  --rail-w: 300px;
-  --drawer-w: min(720px, 100vw);
-
-  /* Motion */
-  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --dur-1: 90ms;
-  --dur-2: 160ms;
-  --dur-3: 240ms;
-
-  /* Previews read these off the host element (shadow roots inherit
-     custom properties), so every sandbox uses the catalogue's stacks. */
-  --ds-sans: var(--font-sans);
-  --ds-mono: var(--font-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-
-    --paper:          oklch(0.14 0.005 260);
-    --surface:        oklch(0.18 0.006 260);
-    --surface-hover:  oklch(0.21 0.007 260);
-    --surface-sunken: oklch(0.115 0.004 260);
-
-    --line:           oklch(0.24 0.008 260);
-    --line-strong:    oklch(0.33 0.01 260);
-
-    --ink:            oklch(0.96 0.002 90);
-    --ink-2:          oklch(0.78 0.006 90);
-    --ink-3:          oklch(0.62 0.008 90);
-    --ink-inverse:    oklch(0.14 0.005 260);
-
-    --accent:         oklch(0.68 0.19 38);
-    --accent-press:   oklch(0.74 0.18 38);
-    --accent-ink:     oklch(0.14 0.005 260);
-    --accent-wash:    oklch(0.68 0.19 38 / 0.14);
-
-    --ok:             oklch(0.72 0.13 155);
-    --warn:           oklch(0.76 0.13 75);
-    --no:             oklch(0.68 0.17 27);
-    --ok-wash:        oklch(0.72 0.13 155 / 0.14);
-    --warn-wash:      oklch(0.76 0.13 75 / 0.14);
-    --no-wash:        oklch(0.68 0.17 27 / 0.14);
-
-    --code-bg:        oklch(0.115 0.004 260);
-    --code-line:      oklch(0.24 0.008 260);
-    --code-ink:       oklch(0.82 0.006 90);
-    --tok-tag:        oklch(0.76 0.1 300);
-    --tok-attr:       oklch(0.76 0.08 250);
-    --tok-str:        oklch(0.78 0.09 150);
-    --tok-kw:         oklch(0.76 0.11 330);
-    --tok-prop:       oklch(0.76 0.08 230);
-    --tok-num:        oklch(0.79 0.1 60);
-    --tok-com:        oklch(0.55 0.008 260);
-    --tok-punct:      oklch(0.62 0.008 260);
-
-    --scrim:          oklch(0.08 0.004 260 / 0.6);
-    --shadow-2:       0 1px 2px oklch(0 0 0 / 0.35),
-                      0 12px 28px -18px oklch(0 0 0 / 0.6);
-    --shadow-drawer:  -20px 0 48px -28px oklch(0 0 0 / 0.7);
-  }
-}
-
-:root[data-theme="dark"] {
-  color-scheme: dark;
-
-  --paper:          oklch(0.14 0.005 260);
-  --surface:        oklch(0.18 0.006 260);
-  --surface-hover:  oklch(0.21 0.007 260);
-  --surface-sunken: oklch(0.115 0.004 260);
-
-  --line:           oklch(0.24 0.008 260);
-  --line-strong:    oklch(0.33 0.01 260);
-
-  --ink:            oklch(0.96 0.002 90);
-  --ink-2:          oklch(0.78 0.006 90);
-  --ink-3:          oklch(0.62 0.008 90);
-  --ink-inverse:    oklch(0.14 0.005 260);
-
-  --accent:         oklch(0.68 0.19 38);
-  --accent-press:   oklch(0.74 0.18 38);
-  --accent-ink:     oklch(0.14 0.005 260);
-  --accent-wash:    oklch(0.68 0.19 38 / 0.14);
-
-  --ok:             oklch(0.72 0.13 155);
-  --warn:           oklch(0.76 0.13 75);
-  --no:             oklch(0.68 0.17 27);
-  --ok-wash:        oklch(0.72 0.13 155 / 0.14);
-  --warn-wash:      oklch(0.76 0.13 75 / 0.14);
-  --no-wash:        oklch(0.68 0.17 27 / 0.14);
-
-  --code-bg:        oklch(0.115 0.004 260);
-  --code-line:      oklch(0.24 0.008 260);
-  --code-ink:       oklch(0.82 0.006 90);
-  --tok-tag:        oklch(0.76 0.1 300);
-  --tok-attr:       oklch(0.76 0.08 250);
-  --tok-str:        oklch(0.78 0.09 150);
-  --tok-kw:         oklch(0.76 0.11 330);
-  --tok-prop:       oklch(0.76 0.08 230);
-  --tok-num:        oklch(0.79 0.1 60);
-  --tok-com:        oklch(0.55 0.008 260);
-  --tok-punct:      oklch(0.62 0.008 260);
-
-  --scrim:          oklch(0.08 0.004 260 / 0.6);
-  --shadow-2:       0 1px 2px oklch(0 0 0 / 0.35),
-                    0 12px 28px -18px oklch(0 0 0 / 0.6);
-  --shadow-drawer:  -20px 0 48px -28px oklch(0 0 0 / 0.7);
-}
 
 /* ------------------------------------------------------------
    2. Reset & base
@@ -231,6 +26,24 @@ html {
 }
 
 body {
+  --t-100: 10px;
+  --t-110: 11px;
+  --t-120: 12px;
+  --t-130: 13px;
+  --t-140: 14px;
+  --t-160: 16px;
+  --t-200: 20px;
+  --t-240: 24px;
+  --t-320: 32px;
+  --track-micro: 0.09em;
+  --track-tight: -0.022em;
+  --shell: 1440px;
+  --pad-x: clamp(16px, 4vw, 48px);
+  --header-h: 56px;
+  --filters-h: 46px;
+  --rail-w: 300px;
+  --drawer-w: min(720px, 100vw);
+
   margin: 0;
   background: var(--paper);
   color: var(--ink-2);

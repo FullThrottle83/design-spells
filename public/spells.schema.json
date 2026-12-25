@@ -99,7 +99,13 @@
         "feature",
         "browsers",
         "supportNote",
-        "verification"
+        "verification",
+        "resolvedTokens",
+        "missingVariables",
+        "requiresColorScheme",
+        "rootPrerequisites",
+        "documentNotes",
+        "companionHtmlPath"
       ],
       "additionalProperties": false,
       "properties": {
@@ -233,6 +239,45 @@
         },
         "verification": {
           "$ref": "#/$defs/verification"
+        },
+        "resolvedTokens": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Resolved shared custom properties from DOCUMENT_TOKENS required by this spell's CSS and markup."
+        },
+        "missingVariables": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Sorted CSS custom properties referenced by this spell that are not defined locally or in DOCUMENT_TOKENS."
+        },
+        "requiresColorScheme": {
+          "type": "boolean",
+          "description": "True when any resolved shared token uses CSS light-dark() and needs color-scheme: light dark on :root."
+        },
+        "rootPrerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Opt-in document-root CSS rules required for the spell to work (for example root scroll-state containers)."
+        },
+        "documentNotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Document-level integration notes for effects that cannot be verified from a single isolated snippet."
+        },
+        "companionHtmlPath": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relative path to a required companion HTML document (e.g. /download/ds-14-next.html), or null if none."
         }
       }
     },

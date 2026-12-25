@@ -14,7 +14,21 @@ VAR_RE = re.compile(r"var\(\s*(--[\w-]+)")
 DECL_RE = re.compile(r"(?<![\w-])(--[\w-]+)\s*:\s*([^;]+);")
 CSS_COMMENTS = re.compile(r"/\*.*?\*/", re.S)
 ROOT_SCROLL_IDS = {"ds-43", "ds-47"}
+ROOT_SCROLL_RULE = "html { container-type: scroll-state; overflow: auto; }"
 DOCUMENT_EFFECT_IDS = {"ds-14", "ds-143"}
+DOCUMENT_EFFECT_NOTES = {
+    "ds-14": (
+        "Document-level effect: cross-document view transitions require both "
+        "linked HTML documents (use the runnable download and companionHtmlPath)."
+    ),
+    "ds-143": (
+        "Document-level effect: print styles apply only in print media; "
+        "inspect via browser Print preview or the runnable download."
+    ),
+}
+COMPANION_HTML_PATHS = {
+    "ds-14": "/download/ds-14-next.html",
+}
 
 
 def resolve_tokens(css: str, markup: str, document_tokens: str) -> tuple[dict[str, str], list[str]]:

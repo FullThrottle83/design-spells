@@ -23,6 +23,8 @@ import readline from "node:readline";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = join(__dirname, "..", "public", "spells.json");
+const BUNDLE_DIR = join(__dirname, "..", "public", "bundle");
+const VALID_SPELL_ID = /^ds-(?:[1-9]\d*|bonus)$/;
 
 const NAME = "design-spells";
 const VERSION = "1.0.0";
@@ -130,7 +132,7 @@ const TOOLS = [
   {
     name: "get_spell",
     description:
-      "Return the full source for one spell by id (e.g. ds-43): description, HTML, modern CSS, Tailwind v4, and browser support. This is what you inject into the user's project.",
+      "Return the full source for one spell by id (e.g. ds-43): description, HTML, modern CSS, Tailwind v4, resolved shared tokens, missing variables, root prerequisites, document notes, and browser support. Optionally include the full local HTML integration bundle via includeBundle.",
     inputSchema: {
       type: "object",
       required: ["id"],
@@ -138,6 +140,11 @@ const TOOLS = [
         id: {
           type: "string",
           description: 'Stable spell id, e.g. "ds-43".',
+        },
+        includeBundle: {
+          type: "boolean",
+          description:
+            "When true, include the full local integration bundle HTML document in integrationBundle (default false).",
         },
       },
     },
@@ -203,6 +210,12 @@ function validateArgs(name, args) {
       if (!safeArgs.id || typeof safeArgs.id !== "string" || !safeArgs.id.trim()) {
         throw new RpcError(-32602, `Missing or invalid required argument "id": expected non-empty string`);
       }
+      if (safeArgs.includeBundle !== undefined && typeof safeArgs.includeBundle !== "boolean") {
+        throw new RpcError(
+          -32602,
+          `Invalid argument "includeBundle": expected boolean, got ${typeof safeArgs.includeBundle}`,
+        );
+      }
       return safeArgs;
     }
 
@@ -239,21 +252,43 @@ function callTool(name, rawArgs = {}) {
       if (!spell) {
         throw new Error(`Unknown spell id "${args.id}". Use search_spells to discover ids.`);
       }
-      return {
+      const response = {
         ...summary(spell),
         html: spell.html,
         css: spell.css,
         tailwind: tailwindFor(spell),
         tailwindFormat: "global-stylesheet-css",
+        resolvedTokens: spell.resolvedTokens ?? {},
+        missingVariables: spell.missingVariables ?? [],
+        requiresColorScheme: Boolean(spell.requiresColorScheme),
+        rootPrerequisites: spell.rootPrerequisites ?? [],
+        documentNotes: spell.documentNotes ?? [],
         runnableHtmlUrl: `${SITE_URL}/download/${spell.id}.html`,
         integrationBundleUrl: `${SITE_URL}/bundle/${spell.id}.txt`,
         integrationBundleFormat: "html-document-with-selected-tokens",
-        companionHtmlUrl: spell.id === "ds-14" ? `${SITE_URL}/download/ds-14-next.html` : null,
+        companionHtmlUrl: spell.companionHtmlPath ? `${SITE_URL}${spell.companionHtmlPath}` : null,
         previewEnvironment: spell.previewEnvironment,
         previewAction: spell.previewAction,
         previewHtml: spell.previewHtml,
         previewCss: spell.previewCss,
       };
+      if (args.includeBundle === true) {
+        if (!VALID_SPELL_ID.test(spell.id)) {
+          throw new Error(`Unsafe spell id "${spell.id}" for bundle lookup.`);
+        }
+        const bundlePath = join(BUNDLE_DIR, `${spell.id}.txt`);
+        try {
+          response.integrationBundle = readFileSync(bundlePath, "utf-8");
+        } catch (err) {
+          if (err && err.code === "ENOENT") {
+            throw new Error(
+              `Integration bundle for "${spell.id}" not found on disk. Run "npm run build" first.`,
+            );
+          }
+          throw err;
+        }
+      }
+      return response;
     }
 
     default:

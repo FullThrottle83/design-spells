@@ -10,6 +10,25 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
+try:
+    from build_bundle import (
+        COMPANION_HTML_PATHS,
+        DOCUMENT_EFFECT_IDS,
+        DOCUMENT_EFFECT_NOTES,
+        ROOT_SCROLL_IDS,
+        ROOT_SCROLL_RULE,
+        resolve_tokens,
+    )
+except ImportError:
+    from scripts.build_bundle import (
+        COMPANION_HTML_PATHS,
+        DOCUMENT_EFFECT_IDS,
+        DOCUMENT_EFFECT_NOTES,
+        ROOT_SCROLL_IDS,
+        ROOT_SCROLL_RULE,
+        resolve_tokens,
+    )
+
 ROOT = Path(__file__).resolve().parents[1]
 SRC = (ROOT / "README.md").read_text(encoding="utf-8")
 
@@ -1942,13 +1961,32 @@ def main() -> None:
         if derived_status != spell["statusLabel"]:
             corrected += 1
             print(f"  status corrected {spell['id']}: {spell['statusLabel']} -> {derived_status} ({','.join(feature_keys)})")
+        preview_html = polish_preview(spell)
+        authored_html = str(spell.get("html") or "").strip()
+        bundle_markup = authored_html or str(preview_html or "").strip()
+        bundle_css = str(spell.get("css") or "").strip()
+        resolved_tokens, missing_variables = resolve_tokens(
+            bundle_css, bundle_markup, DOCUMENT_TOKENS
+        )
+        requires_color_scheme = any(
+            "light-dark(" in value for value in resolved_tokens.values()
+        )
+        root_prerequisites = (
+            [ROOT_SCROLL_RULE] if spell["id"] in ROOT_SCROLL_IDS else []
+        )
+        document_notes = (
+            [DOCUMENT_EFFECT_NOTES[spell["id"]]]
+            if spell["id"] in DOCUMENT_EFFECT_IDS
+            else []
+        )
+        companion_html_path = COMPANION_HTML_PATHS.get(spell["id"])
         item = {
             **spell,
             "status": status,
             "statusLabel": status_label,
             "previewEnvironment": environment,
             "previewAction": preview_action(spell["css"], spell["html"]),
-            "previewHtml": polish_preview(spell),
+            "previewHtml": preview_html,
             "previewCss": rewrite_preview_assets(
                 spell["css"]
                 if environment == "document"
@@ -1961,6 +1999,12 @@ def main() -> None:
             # A support lookup is not a browser run or an accessibility audit.
             # Promote these claims only with a documented, per-spell review.
             "verification": verification_for_spell(spell["id"], verification_overrides),
+            "resolvedTokens": resolved_tokens,
+            "missingVariables": missing_variables,
+            "requiresColorScheme": requires_color_scheme,
+            "rootPrerequisites": root_prerequisites,
+            "documentNotes": document_notes,
+            "companionHtmlPath": companion_html_path,
         }
         payload.append(item)
     print(f"status labels corrected from support data: {corrected}")

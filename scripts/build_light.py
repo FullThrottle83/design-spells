@@ -62,6 +62,7 @@ def render(catalogue: dict) -> str:
 <meta property="og:title" content="Design Spells — native HTML &amp; CSS techniques">
 <meta property="og:description" content="{total} copyable HTML/CSS techniques with isolated demos and browser-support guidance.">
 <meta property="og:url" content="https://design-spells.hultsan20.workers.dev/">
+<link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/catalogue.css">
 <script src="/catalogue.js" defer></script>
 </head>

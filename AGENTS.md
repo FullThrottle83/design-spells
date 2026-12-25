@@ -6,6 +6,7 @@ This repository is a canonical reference bank of ~150 zero-client-JS design spel
 
 When working in this repository, rely on these files as the authoritative sources:
 - **Data:** `README.md` is the canonical source for all spell content. `scripts/build.py` parses it and generates `public/spells.json`.
+- **Visual design:** `DESIGN.md` is the authoritative visual specification for the web shells, implemented via the shared token contract in `public/tokens.css`.
 - **Contracts:** `public/spells.schema.json` defines the strict JSON Schema, and `schema/spells.d.ts` provides the TypeScript types.
 - **MCP Server:** `mcp/server.mjs` is the entry point exposing the catalogue via the Model Context Protocol.
 

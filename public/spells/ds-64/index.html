@@ -58,6 +58,13 @@
 
 @keyframes drift {
   to { offset-distance: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-orb {
+    animation: none;
+    offset-path: none;
+  }
 }</code></pre>
     </section>
     <section aria-labelledby="support-title">

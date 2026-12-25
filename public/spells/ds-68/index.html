@@ -76,6 +76,21 @@
 @keyframes marquee-scroll {
   from { transform: translateX(0%); }
   to   { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+  }
+  .marquee-track[aria-hidden=&quot;true&quot;] {
+    display: none;
+  }
 }</code></pre>
     </section>
     <section aria-labelledby="support-title">

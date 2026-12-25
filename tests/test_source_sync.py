@@ -48,6 +48,21 @@ class SourceSyncTest(unittest.TestCase):
         css = section.split("```css", 1)[1].split("```", 1)[0]
         self.assertEqual(brace_balance(css), 0)
 
+    def test_infinite_animation_spells_define_reduced_motion_rules(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        infinite_spells = []
+        for spell in parse_spells(readme):
+            css = re.sub(r"/\*[\s\S]*?\*/", "", spell["css"])
+            if re.search(r"\binfinite\b", css):
+                infinite_spells.append(spell["id"])
+                with self.subTest(spell=spell["id"]):
+                    self.assertIn(
+                        "@media (prefers-reduced-motion: reduce)",
+                        css,
+                        f'{spell["id"]}: infinite animation must define @media (prefers-reduced-motion: reduce)',
+                    )
+        self.assertGreaterEqual(len(infinite_spells), 4)
+
 
 if __name__ == "__main__":
     unittest.main()

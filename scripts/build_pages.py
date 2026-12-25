@@ -306,7 +306,6 @@ html:has(#scheme-dark:checked) { color-scheme: dark; }
     .page-transition {padding:clamp(2rem,7vw,6rem);max-width:60rem;margin:auto}
     .page-transition a {display:inline-block;margin-top:2rem}
     .print-example {max-width:42rem;margin:3rem auto;line-height:1.7;padding:1rem}
-    @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
     """
     return f"""<!doctype html>
 <html lang="en">

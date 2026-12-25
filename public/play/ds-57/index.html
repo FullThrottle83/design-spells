@@ -103,6 +103,14 @@
     color: var(--color-text-muted);
     font-size: 12px;
   }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0s !important;
+      scroll-behavior: auto !important;
+    }
+  }
 
 
     *,*::before,*::after {box-sizing:border-box}
@@ -116,7 +124,6 @@
     .page-transition {padding:clamp(2rem,7vw,6rem);max-width:60rem;margin:auto}
     .page-transition a {display:inline-block;margin-top:2rem}
     .print-example {max-width:42rem;margin:3rem auto;line-height:1.7;padding:1rem}
-    @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
     
 .checkout-form:has(input:user-invalid, textarea:user-invalid) button[type="submit"] {
   opacity: 0.5;

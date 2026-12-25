@@ -1070,14 +1070,14 @@
       "note": "",
       "description": "A CSS-driven loading surface.",
       "html": "",
-      "css": "@keyframes shimmer {\n  from { background-position: -200% 0; }\n  to   { background-position: 200% 0; }\n}\n.skeleton {\n  background: linear-gradient(90deg,\n    var(--color-surface-offset) 25%,\n    var(--color-surface-dynamic) 50%,\n    var(--color-surface-offset) 75%);\n  background-size: 200% 100%;\n  animation: shimmer 1.5s ease-in-out infinite;\n}\n",
+      "css": "@keyframes shimmer {\n  from { background-position: -200% 0; }\n  to   { background-position: 200% 0; }\n}\n.skeleton {\n  background: linear-gradient(90deg,\n    var(--color-surface-offset) 25%,\n    var(--color-surface-dynamic) 50%,\n    var(--color-surface-offset) 75%);\n  background-size: 200% 100%;\n  animation: shimmer 1.5s ease-in-out infinite;\n}\n@media (prefers-reduced-motion: reduce) {\n  .skeleton {\n    animation: none;\n    background: var(--color-surface-offset);\n  }\n}\n",
       "previewEnvironment": "shadow",
       "previewAction": {
         "kind": "none",
         "hint": ""
       },
       "previewHtml": "<div class=\"skeleton\" style=\"inline-size:16rem;block-size:4.5rem;border-radius:8px\"></div>",
-      "previewCss": "@keyframes shimmer {\n  from { background-position: -200% 0; }\n  to   { background-position: 200% 0; }\n}\n.skeleton {\n  background: linear-gradient(90deg,\n    var(--color-surface-offset) 25%,\n    var(--color-surface-dynamic) 50%,\n    var(--color-surface-offset) 75%);\n  background-size: 200% 100%;\n  animation: shimmer 1.5s ease-in-out infinite;\n}\n",
+      "previewCss": "@keyframes shimmer {\n  from { background-position: -200% 0; }\n  to   { background-position: 200% 0; }\n}\n.skeleton {\n  background: linear-gradient(90deg,\n    var(--color-surface-offset) 25%,\n    var(--color-surface-dynamic) 50%,\n    var(--color-surface-offset) 75%);\n  background-size: 200% 100%;\n  animation: shimmer 1.5s ease-in-out infinite;\n}\n@media (prefers-reduced-motion: reduce) {\n  .skeleton {\n    animation: none;\n    background: var(--color-surface-offset);\n  }\n}\n",
       "featureKeys": [
         "baseline"
       ],
@@ -1272,14 +1272,14 @@
       "note": "",
       "description": "A smooth infinite logo marquee with edge fades via `mask-image`. **Note:** Requires duplicated HTML markup (two identical `.marquee-track` elements) to loop without a gap. Pauses automatically on `:hover` and `:focus-within` for accessibility.",
       "html": "<div class=\"marquee\">\n  <div class=\"marquee-track\">\n    <span>Logo 1</span><span>Logo 2</span><span>Logo 3</span>\n  </div>\n  <!-- Duplicated track for a seamless loop -->\n  <div class=\"marquee-track\" aria-hidden=\"true\">\n    <span>Logo 1</span><span>Logo 2</span><span>Logo 3</span>\n  </div>\n",
-      "css": ".marquee {\n  display: flex;\n  overflow: hidden;\n  user-select: none;\n  gap: 2rem;\n  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n}\n\n.marquee-track {\n  display: flex;\n  flex-shrink: 0;\n  gap: 2rem;\n  align-items: center;\n  min-width: 100%;\n  animation: marquee-scroll 25s linear infinite;\n}\n\n.marquee:hover .marquee-track,\n.marquee:focus-within .marquee-track {\n  animation-play-state: paused;\n}\n\n@keyframes marquee-scroll {\n  from { transform: translateX(0%); }\n  to   { transform: translateX(-100%); }\n}\n",
+      "css": ".marquee {\n  display: flex;\n  overflow: hidden;\n  user-select: none;\n  gap: 2rem;\n  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n}\n\n.marquee-track {\n  display: flex;\n  flex-shrink: 0;\n  gap: 2rem;\n  align-items: center;\n  min-width: 100%;\n  animation: marquee-scroll 25s linear infinite;\n}\n\n.marquee:hover .marquee-track,\n.marquee:focus-within .marquee-track {\n  animation-play-state: paused;\n}\n\n@keyframes marquee-scroll {\n  from { transform: translateX(0%); }\n  to   { transform: translateX(-100%); }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .marquee {\n    overflow-x: auto;\n    mask-image: none;\n    -webkit-mask-image: none;\n  }\n  .marquee-track {\n    animation: none;\n    flex-wrap: wrap;\n  }\n  .marquee-track[aria-hidden=\"true\"] {\n    display: none;\n  }\n}\n",
       "previewEnvironment": "shadow",
       "previewAction": {
         "kind": "hover-or-focus",
         "hint": "Hover or focus to preview"
       },
       "previewHtml": "<div class=\"marquee\">\n  <div class=\"marquee-track\">\n    <span>Logo 1</span><span>Logo 2</span><span>Logo 3</span>\n  </div>\n  <!-- Duplicated track for a seamless loop -->\n  <div class=\"marquee-track\" aria-hidden=\"true\">\n    <span>Logo 1</span><span>Logo 2</span><span>Logo 3</span>\n  </div>",
-      "previewCss": ".marquee {\n  display: flex;\n  overflow: hidden;\n  user-select: none;\n  gap: 2rem;\n  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n}\n\n.marquee-track {\n  display: flex;\n  flex-shrink: 0;\n  gap: 2rem;\n  align-items: center;\n  min-width: 100%;\n  animation: marquee-scroll 25s linear infinite;\n}\n\n.marquee:hover .marquee-track,\n.marquee:focus-within .marquee-track {\n  animation-play-state: paused;\n}\n\n@keyframes marquee-scroll {\n  from { transform: translateX(0%); }\n  to   { transform: translateX(-100%); }\n}\n",
+      "previewCss": ".marquee {\n  display: flex;\n  overflow: hidden;\n  user-select: none;\n  gap: 2rem;\n  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);\n}\n\n.marquee-track {\n  display: flex;\n  flex-shrink: 0;\n  gap: 2rem;\n  align-items: center;\n  min-width: 100%;\n  animation: marquee-scroll 25s linear infinite;\n}\n\n.marquee:hover .marquee-track,\n.marquee:focus-within .marquee-track {\n  animation-play-state: paused;\n}\n\n@keyframes marquee-scroll {\n  from { transform: translateX(0%); }\n  to   { transform: translateX(-100%); }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .marquee {\n    overflow-x: auto;\n    mask-image: none;\n    -webkit-mask-image: none;\n  }\n  .marquee-track {\n    animation: none;\n    flex-wrap: wrap;\n  }\n  .marquee-track[aria-hidden=\"true\"] {\n    display: none;\n  }\n}\n",
       "featureKeys": [
         "baseline"
       ],
@@ -3439,14 +3439,14 @@
       "note": "",
       "description": "A color gradient that rotates along the card’s edge. Possible because `@property` allows typed interpolation of an `<angle>`.",
       "html": "",
-      "css": "@property --border-angle {\n  syntax: \"<angle>\";\n  initial-value: 0turn;\n  inherits: false;\n}\n\n.premium-glow-card {\n  border: 2px solid transparent;\n  background-clip: padding-box, border-box;\n  background-origin: padding-box, border-box;\n  background-image:\n    linear-gradient(var(--color-surface), var(--color-surface)),\n    conic-gradient(from var(--border-angle), transparent 60%, var(--color-primary), transparent 100%);\n  animation: spin-border 4s linear infinite;\n}\n\n@keyframes spin-border {\n  to { --border-angle: 1turn; }\n}\n",
+      "css": "@property --border-angle {\n  syntax: \"<angle>\";\n  initial-value: 0turn;\n  inherits: false;\n}\n\n.premium-glow-card {\n  border: 2px solid transparent;\n  background-clip: padding-box, border-box;\n  background-origin: padding-box, border-box;\n  background-image:\n    linear-gradient(var(--color-surface), var(--color-surface)),\n    conic-gradient(from var(--border-angle), transparent 60%, var(--color-primary), transparent 100%);\n  animation: spin-border 4s linear infinite;\n}\n\n@keyframes spin-border {\n  to { --border-angle: 1turn; }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .premium-glow-card {\n    animation: none;\n    background-image:\n      linear-gradient(var(--color-surface), var(--color-surface)),\n      linear-gradient(135deg, var(--color-primary), transparent 70%);\n  }\n}\n",
       "previewEnvironment": "shadow",
       "previewAction": {
         "kind": "none",
         "hint": ""
       },
       "previewHtml": "<article class=\"premium-glow-card\" style=\"padding:1.25rem\">Breathing border</article>",
-      "previewCss": "@property --border-angle {\n  syntax: \"<angle>\";\n  initial-value: 0turn;\n  inherits: false;\n}\n\n.premium-glow-card {\n  border: 2px solid transparent;\n  background-clip: padding-box, border-box;\n  background-origin: padding-box, border-box;\n  background-image:\n    linear-gradient(var(--color-surface), var(--color-surface)),\n    conic-gradient(from var(--border-angle), transparent 60%, var(--color-primary), transparent 100%);\n  animation: spin-border 4s linear infinite;\n}\n\n@keyframes spin-border {\n  to { --border-angle: 1turn; }\n}\n",
+      "previewCss": "@property --border-angle {\n  syntax: \"<angle>\";\n  initial-value: 0turn;\n  inherits: false;\n}\n\n.premium-glow-card {\n  border: 2px solid transparent;\n  background-clip: padding-box, border-box;\n  background-origin: padding-box, border-box;\n  background-image:\n    linear-gradient(var(--color-surface), var(--color-surface)),\n    conic-gradient(from var(--border-angle), transparent 60%, var(--color-primary), transparent 100%);\n  animation: spin-border 4s linear infinite;\n}\n\n@keyframes spin-border {\n  to { --border-angle: 1turn; }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .premium-glow-card {\n    animation: none;\n    background-image:\n      linear-gradient(var(--color-surface), var(--color-surface)),\n      linear-gradient(135deg, var(--color-primary), transparent 70%);\n  }\n}\n",
       "featureKeys": [
         "property"
       ],
@@ -3479,14 +3479,14 @@
       "note": "",
       "description": "Animate an element along a curved path for decorative floating pieces (background shapes, dotted trails, orbiting icons).",
       "html": "",
-      "css": ".floating-orb {\n  inline-size: 12rem;\n  block-size: 12rem;\n  border-radius: 999px;\n  background: radial-gradient(circle, var(--color-primary), transparent 70%);\n  filter: blur(40px);\n  opacity: .35;\n\n  offset-path: path(\"M 0 0 C 200 100, 400 -100, 600 0 S 1000 100, 1200 0\");\n  offset-rotate: 0deg;\n  animation: drift 18s linear infinite alternate;\n}\n\n@keyframes drift {\n  to { offset-distance: 100%; }\n}\n",
+      "css": ".floating-orb {\n  inline-size: 12rem;\n  block-size: 12rem;\n  border-radius: 999px;\n  background: radial-gradient(circle, var(--color-primary), transparent 70%);\n  filter: blur(40px);\n  opacity: .35;\n\n  offset-path: path(\"M 0 0 C 200 100, 400 -100, 600 0 S 1000 100, 1200 0\");\n  offset-rotate: 0deg;\n  animation: drift 18s linear infinite alternate;\n}\n\n@keyframes drift {\n  to { offset-distance: 100%; }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .floating-orb {\n    animation: none;\n    offset-path: none;\n  }\n}\n",
       "previewEnvironment": "shadow",
       "previewAction": {
         "kind": "none",
         "hint": ""
       },
       "previewHtml": "<div class=\"floating-orb\"></div>",
-      "previewCss": ".floating-orb {\n  inline-size: 12rem;\n  block-size: 12rem;\n  border-radius: 999px;\n  background: radial-gradient(circle, var(--color-primary), transparent 70%);\n  filter: blur(40px);\n  opacity: .35;\n\n  offset-path: path(\"M 0 0 C 200 100, 400 -100, 600 0 S 1000 100, 1200 0\");\n  offset-rotate: 0deg;\n  animation: drift 18s linear infinite alternate;\n}\n\n@keyframes drift {\n  to { offset-distance: 100%; }\n}\n",
+      "previewCss": ".floating-orb {\n  inline-size: 12rem;\n  block-size: 12rem;\n  border-radius: 999px;\n  background: radial-gradient(circle, var(--color-primary), transparent 70%);\n  filter: blur(40px);\n  opacity: .35;\n\n  offset-path: path(\"M 0 0 C 200 100, 400 -100, 600 0 S 1000 100, 1200 0\");\n  offset-rotate: 0deg;\n  animation: drift 18s linear infinite alternate;\n}\n\n@keyframes drift {\n  to { offset-distance: 100%; }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .floating-orb {\n    animation: none;\n    offset-path: none;\n  }\n}\n",
       "featureKeys": [
         "offset-path"
       ],

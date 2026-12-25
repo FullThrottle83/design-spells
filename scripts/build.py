@@ -1126,6 +1126,14 @@ PREVIEW_TOKENS = """
     color: var(--color-text-muted);
     font-size: 12px;
   }
+  @media (prefers-reduced-motion: reduce) {
+    :host, *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0s !important;
+      scroll-behavior: auto !important;
+    }
+  }
 """
 
 DOCUMENT_TOKENS = """
@@ -1224,6 +1232,14 @@ DOCUMENT_TOKENS = """
     text-align: center;
     color: var(--color-text-muted);
     font-size: 12px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0s !important;
+      scroll-behavior: auto !important;
+    }
   }
 """
 

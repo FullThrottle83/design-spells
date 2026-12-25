@@ -27,7 +27,13 @@ from pathlib import Path
 
 from scripts.build import (
     CAT_ORDER,
+    FEATURE_BROWSERS,
+    SUPPORT_AS_OF,
     astro_for,
+    combine_support,
+    derive_status,
+    detect_features,
+    guard_unknown_features,
     tailwind_for,
     highlight_css,
     highlight_html,
@@ -580,6 +586,230 @@ class LeanCatalogueTest(unittest.TestCase):
         self.assertNotIn(b'srcdoc=', output)
         self.assertNotIn(b'<pre class="code__view"', output)
         self.assertIn(b'/catalogue.js', output)
+
+
+class FeatureRegistryAndGuardTest(unittest.TestCase):
+    """Late-2026/2027 feature registry, conservative support, and unknown-feature guard."""
+
+    def test_support_as_of_refreshed(self):
+        self.assertEqual(SUPPORT_AS_OF, "2026-12-25")
+        self.assertEqual(load_catalogue()["supportAsOf"], "2026-12-25")
+
+    def test_late_2026_and_2027_feature_probes(self):
+        cases = [
+            (
+                "anchored-query",
+                "@container anchored(fallback: flip-block) { .arrow { rotate: 180deg; } }",
+                "",
+                "Anchored Flip Arrow",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "scroll-target-group",
+                ".toc { scroll-target-group: auto; }",
+                "<nav class=\"toc\"><a href=\"#s1\">Section 1</a></nav>",
+                "CSS Scrollspy",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "target-current",
+                ".toc a:target-current { font-weight: 700; }",
+                "<nav class=\"toc\"><a href=\"#s1\">Section 1</a></nav>",
+                "Active Section Link",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "css-progress",
+                ".hero { --t: progress(100vw, 320px, 1200px); opacity: calc(0.4 + 0.6 * var(--t)); }",
+                "<section class=\"hero\">Hero</section>",
+                "Fluid Progress Ratio",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "style-query",
+                "@container style(--variant: accent) { .badge { border-color: currentColor; } }",
+                "<span class=\"badge\">New</span>",
+                "Style Container Variant",
+                "newer",
+                "Newer",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "yes"},
+            ),
+            (
+                "vt-match-element",
+                ".card { view-transition-name: match-element; }",
+                "<article class=\"card\">Card</article>",
+                "Auto Match-Element Transition",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "selectedcontent",
+                "select, ::picker(select) { appearance: base-select; }",
+                "<select><button><selectedcontent></selectedcontent></button><option>A</option></select>",
+                "Rich Select Trigger",
+                "progressive",
+                "Progressive",
+                {"chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no"},
+            ),
+            (
+                "linear-easing",
+                ".pill { transition: transform 320ms linear(0, 0.25 40%, 1.05 80%, 1); }",
+                "<button class=\"pill\">Bounce</button>",
+                "Spring Linear Easing",
+                "baseline",
+                "Baseline",
+                {"chrome": "yes", "edge": "yes", "firefox": "yes", "safari": "yes"},
+            ),
+        ]
+        for expected_key, css, markup, title, authored_status, expected_status, expected_browsers in cases:
+            with self.subTest(feature=expected_key):
+                self.assertIn(expected_key, FEATURE_BROWSERS)
+                keys = detect_features(css, markup, title, authored_status)
+                self.assertIn(expected_key, keys)
+                self.assertEqual(keys[0], expected_key, f"{expected_key} should match ahead of broader rules: {keys}")
+                browsers = combine_support(keys)
+                self.assertEqual(browsers, expected_browsers)
+                self.assertEqual(derive_status(browsers), expected_status)
+
+    def test_no_false_positives_for_gradients_html_progress_and_generic_rules(self):
+        # linear-gradient() and repeating-linear-gradient() must NOT trigger linear-easing
+        gradient_keys = detect_features(
+            ".shimmer { background: linear-gradient(90deg, #111, #333); "
+            "border-image: repeating-linear-gradient(45deg, red, blue 10px) 1; }",
+            "<div class=\"shimmer\"></div>",
+            "Gradient Shimmer",
+            "baseline",
+        )
+        self.assertEqual(gradient_keys, ["baseline"])
+
+        # HTML <progress> and CSS progress selector must NOT trigger css-progress
+        progress_el_keys = detect_features(
+            "progress { inline-size: 100%; block-size: 0.5rem; }",
+            "<progress value=\"50\" max=\"100\"></progress>",
+            "Themed `<progress>`",
+            "baseline",
+        )
+        self.assertEqual(progress_el_keys, ["baseline"])
+
+        # Generic size container query must NOT trigger anchored-query or style-query
+        size_container_keys = detect_features(
+            "@container (inline-size > 30rem) { .card { display: grid; } }",
+            "<div class=\"card\"></div>",
+            "Responsive Card",
+            "baseline",
+        )
+        self.assertEqual(size_container_keys, ["container"])
+
+        # Generic named view transition must NOT trigger vt-match-element
+        named_vt_keys = detect_features(
+            ".hero { view-transition-name: hero-card; }",
+            "<div class=\"hero\"></div>",
+            "Named View Transition",
+            "baseline",
+        )
+        self.assertEqual(named_vt_keys, ["view-transitions-same"])
+
+    def test_unknown_feature_guard_rejects_unregistered_progressive_and_supports_spells(self):
+        progressive_spell = {
+            "id": "ds-999",
+            "title": "Future 2027 Feature",
+            "status": "progressive",
+            "statusLabel": "Progressive",
+            "css": ".future { future-layout-mode: magic; }",
+            "html": "<div class=\"future\"></div>",
+        }
+        keys = detect_features(
+            progressive_spell["css"],
+            progressive_spell["html"],
+            progressive_spell["title"],
+            progressive_spell["status"],
+        )
+        self.assertEqual(keys, ["baseline"])
+        with self.assertRaises(ValueError) as ctx:
+            guard_unknown_features(progressive_spell, keys)
+        self.assertIn("ds-999", str(ctx.exception))
+        self.assertIn("FEATURE_BROWSERS", str(ctx.exception))
+
+        supports_spell = {
+            "id": "ds-998",
+            "title": "Guarded Future Feature",
+            "status": "baseline",
+            "statusLabel": "Baseline",
+            "css": "@supports (future-prop: 1) { .x { future-prop: 1; } }",
+            "html": "<div class=\"x\"></div>",
+        }
+        supports_keys = detect_features(
+            supports_spell["css"],
+            supports_spell["html"],
+            supports_spell["title"],
+            supports_spell["status"],
+        )
+        self.assertEqual(supports_keys, ["baseline"])
+        with self.assertRaises(ValueError) as ctx:
+            guard_unknown_features(supports_spell, supports_keys)
+        self.assertIn("ds-998", str(ctx.exception))
+
+        # Baseline spell without @supports (even with @supports in a comment) passes cleanly
+        baseline_spell = {
+            "id": "ds-997",
+            "title": "Plain Baseline Spell",
+            "status": "baseline",
+            "statusLabel": "Baseline",
+            "css": "/* no @supports needed */\n.plain { color: inherit; }",
+            "html": "<div class=\"plain\"></div>",
+        }
+        guard_unknown_features(baseline_spell, ["baseline"])
+
+        # Recognized Progressive spell passes cleanly
+        recognized_spell = {
+            "id": "ds-996",
+            "title": "Recognized Scroll Target Group",
+            "status": "progressive",
+            "statusLabel": "Progressive",
+            "css": "@supports (scroll-target-group: auto) { .toc { scroll-target-group: auto; } }",
+            "html": "<nav class=\"toc\"></nav>",
+        }
+        recognized_keys = detect_features(
+            recognized_spell["css"],
+            recognized_spell["html"],
+            recognized_spell["title"],
+            recognized_spell["status"],
+        )
+        self.assertEqual(recognized_keys, ["scroll-target-group"])
+        guard_unknown_features(recognized_spell, recognized_keys)
+
+    def test_build_cli_fails_fast_on_unknown_progressive_spell(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            sandbox = Path(tmp)
+            shutil.copytree(ROOT / "scripts", sandbox / "scripts")
+            (sandbox / "public").mkdir()
+            (sandbox / "README.md").write_text(
+                "# Design Spells\n\n"
+                "# Spells\n\n"
+                "## Interaction\n\n"
+                "### 999. Unregistered Experimental Spell\n"
+                "*Interaction · Progressive · 0 JS*\n\n"
+                "Uses an unregistered 2027 property.\n\n"
+                "```html\n<div class=\"x\"></div>\n```\n\n"
+                "```css\n.x { future-unregistered-prop: 1; }\n```\n",
+                encoding="utf-8",
+            )
+            result = subprocess.run(
+                [sys.executable, "scripts/build.py"],
+                cwd=sandbox, capture_output=True, text=True,
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("ds-999", result.stderr)
+            self.assertIn("FEATURE_BROWSERS", result.stderr)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

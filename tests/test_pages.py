@@ -93,6 +93,35 @@ class StaticPagesTest(unittest.TestCase):
         self.assertIn('href="ds-14.html"', export_b)
         self.assertIn('download="ds-14-next.html"', (PUBLIC / "spells" / "ds-14" / "index.html").read_text(encoding="utf-8"))
 
+    def test_every_demo_and_download_includes_full_reduced_motion_reset(self):
+        required_tokens = (
+            "@media (prefers-reduced-motion: reduce)",
+            "animation-duration: 0.01ms !important;",
+            "animation-iteration-count: 1 !important;",
+            "transition-duration: 0s !important;",
+            "scroll-behavior: auto !important;",
+        )
+        demo_paths = list((PUBLIC / "play").rglob("index.html")) + list((PUBLIC / "download").glob("*.html"))
+        self.assertGreater(len(demo_paths), 0)
+        for path in demo_paths:
+            with self.subTest(path=str(path.relative_to(ROOT))):
+                content = path.read_text(encoding="utf-8")
+                for token in required_tokens:
+                    self.assertIn(token, content)
+
+    def test_classic_shadow_dom_previews_include_reduced_motion_reset(self):
+        classic = (PUBLIC / "classic" / "index.html").read_text(encoding="utf-8")
+        templates = classic.split('<template shadowrootmode="open">')[1:]
+        self.assertGreater(len(templates), 0)
+        for idx, fragment in enumerate(templates):
+            style_block = fragment.split("<style>", 1)[1].split("</style>", 1)[0]
+            with self.subTest(template=idx):
+                self.assertIn("@media (prefers-reduced-motion: reduce)", style_block)
+                self.assertIn("animation-duration: 0.01ms !important;", style_block)
+                self.assertIn("animation-iteration-count: 1 !important;", style_block)
+                self.assertIn("transition-duration: 0s !important;", style_block)
+                self.assertIn("scroll-behavior: auto !important;", style_block)
+
 
 if __name__ == "__main__":
     unittest.main()

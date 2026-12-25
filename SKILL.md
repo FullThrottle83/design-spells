@@ -1125,6 +1125,12 @@ A CSS-driven loading surface.
   background-size: 200% 100%;
   animation: shimmer 1.5s ease-in-out infinite;
 }
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+    background: var(--color-surface-offset);
+  }
+}
 ```
 
 ### 14. Native Page Transitions (`@view-transition`)
@@ -1347,6 +1353,21 @@ A smooth infinite logo marquee with edge fades via `mask-image`.
 @keyframes marquee-scroll {
   from { transform: translateX(0%); }
   to   { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+  }
+  .marquee-track[aria-hidden="true"] {
+    display: none;
+  }
 }
 ```
 
@@ -2944,6 +2965,15 @@ A color gradient that rotates along the card’s edge. Possible because `@proper
 @keyframes spin-border {
   to { --border-angle: 1turn; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-glow-card {
+    animation: none;
+    background-image:
+      linear-gradient(var(--color-surface), var(--color-surface)),
+      linear-gradient(135deg, var(--color-primary), transparent 70%);
+  }
+}
 ```
 
 ### 64. Path Motion (`offset-path`)
@@ -2967,6 +2997,13 @@ Animate an element along a curved path for decorative floating pieces (backgroun
 
 @keyframes drift {
   to { offset-distance: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-orb {
+    animation: none;
+    offset-path: none;
+  }
 }
 ```
 

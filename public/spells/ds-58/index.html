@@ -61,6 +61,15 @@
 
 @keyframes spin-border {
   to { --border-angle: 1turn; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-glow-card {
+    animation: none;
+    background-image:
+      linear-gradient(var(--color-surface), var(--color-surface)),
+      linear-gradient(135deg, var(--color-primary), transparent 70%);
+  }
 }</code></pre>
     </section>
     <section aria-labelledby="support-title">

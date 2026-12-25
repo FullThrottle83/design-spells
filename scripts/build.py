@@ -51,7 +51,7 @@ CATEGORY_UI = {
     "Media": "Media",
 }
 
-SUPPORT_AS_OF = "2026-08-24"
+SUPPORT_AS_OF = "2026-12-25"
 
 VERIFICATION_SOURCE = ROOT / "data" / "verification.json"
 VERIFICATION_KINDS = {"support", "behavior", "accessibility"}
@@ -398,6 +398,46 @@ FEATURE_BROWSERS = {
         "chrome": "yes", "edge": "yes", "firefox": "yes", "safari": "yes",
         "note": "round() is Baseline 2024 across current major engines.",
     },
+    "anchored-query": {
+        "feature": "@container anchored()",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 143+ only in stable browsers. Firefox and Safari do not support anchored container queries.",
+    },
+    "scroll-target-group": {
+        "feature": "scroll-target-group",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 140+ only in stable browsers. Firefox and Safari do not support scroll-target-group.",
+    },
+    "target-current": {
+        "feature": ":target-current",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 135+ only in stable browsers. Firefox and Safari do not support :target-current.",
+    },
+    "css-progress": {
+        "feature": "CSS progress()",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 133+ in stable browsers. Firefox and Safari lack stable cross-engine support; provide a static fallback.",
+    },
+    "style-query": {
+        "feature": "@container style()",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "yes",
+        "note": "Chrome/Edge 111+ and Safari 18+; Firefox does not yet support custom-property style container queries in stable.",
+    },
+    "vt-match-element": {
+        "feature": "view-transition-name: match-element",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 137+ only in stable browsers. Firefox and Safari require explicit view-transition-name values.",
+    },
+    "selectedcontent": {
+        "feature": "<selectedcontent>",
+        "chrome": "yes", "edge": "yes", "firefox": "no", "safari": "no",
+        "note": "Chrome/Edge 135+ as part of customizable <select> (appearance: base-select). Firefox and Safari lack stable support.",
+    },
+    "linear-easing": {
+        "feature": "linear() easing",
+        "chrome": "yes", "edge": "yes", "firefox": "yes", "safari": "yes",
+        "note": "Chrome/Edge 113+, Firefox 112+, Safari 17.2+; Baseline since late 2023.",
+    },
 }
 
 
@@ -425,14 +465,22 @@ def detect_features(css: str, html: str, title: str, status: str) -> list[str]:
         (r":open\b", "open-pseudo"),
         (r"hidden=[\"']until-found", "until-found"),
         (r"::scroll-marker|::scroll-button", "scroll-markers"),
+        (r"(?<![a-zA-Z0-9_-])scroll-target-group(?![a-zA-Z0-9_-])", "scroll-target-group"),
+        (r":target-current(?![a-zA-Z0-9_-])", "target-current"),
         (r"::checkmark|::picker-icon", "select-pseudos"),
+        (r"<selectedcontent\b|(?<![a-zA-Z0-9_-])selectedcontent(?![a-zA-Z0-9_-])", "selectedcontent"),
         (r"appearance:\s*base-select", "base-select"),
         (r"corner-shape", "corner-shape"),
+        (r"@container\b[^{]*\banchored\(", "anchored-query"),
+        (r"@container\b[^{]*\bstyle\(", "style-query"),
         (r"container-type:\s*scroll-state|@container\s+scroll-state", "scroll-state"),
         (r"animation-timeline:\s*view\(", "view-timeline"),
         (r"animation-timeline:\s*scroll\(", "scroll-timeline"),
         (r"@view-transition\s*\{[^}]*navigation\s*:\s*auto", "view-transitions-cross"),
+        (r"view-transition-name\s*:\s*match-element(?![a-zA-Z0-9_-])", "vt-match-element"),
         (r"@view-transition|view-transition-name|view-transition-class|::view-transition", "view-transitions-same"),
+        (r"(?<![a-zA-Z0-9_-])progress\(", "css-progress"),
+        (r"(?<![a-zA-Z0-9_-])linear\(", "linear-easing"),
         (r"anchor-name|position-anchor|position-area", "anchor"),
         (r"interpolate-size", "interpolate-size"),
         (r"field-sizing", "field-sizing"),
@@ -490,6 +538,29 @@ def derive_status(browsers: dict) -> str:
     if no_count == 1 or "partial" in values:
         return "Newer"
     return "Baseline"
+
+
+def guard_unknown_features(spell: dict, feature_keys: list[str]) -> None:
+    """Refuse to silently promote Progressive or @supports spells to Baseline."""
+    if feature_keys != ["baseline"]:
+        return
+    authored_progressive = (
+        str(spell.get("statusLabel", "")).strip().lower() == "progressive"
+        or str(spell.get("status", "")).strip().lower() == "progressive"
+    )
+    css_without_comments = re.sub(r"/\*.*?\*/", "", spell.get("css", ""), flags=re.S)
+    has_supports = bool(re.search(r"@supports\b", css_without_comments))
+    if authored_progressive or has_supports:
+        reasons = []
+        if authored_progressive:
+            reasons.append("authored as Progressive")
+        if has_supports:
+            reasons.append("uses @supports")
+        reason_text = " and ".join(reasons)
+        raise ValueError(
+            f"{spell['id']}: spell {reason_text} but detect_features() fell back to ['baseline']. "
+            "Register its CSS/HTML feature in FEATURE_BROWSERS and detect_features() in scripts/build.py."
+        )
 
 
 IMG = (
@@ -1934,6 +2005,7 @@ def main() -> None:
     corrected = 0
     for spell in spells:
         feature_keys = detect_features(spell["css"], spell["html"], spell["title"], spell["status"])
+        guard_unknown_features(spell, feature_keys)
         browsers_support = combine_support(feature_keys)
         derived_status = derive_status(browsers_support)
         environment = preview_environment(spell["css"])

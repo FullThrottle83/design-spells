@@ -1,6 +1,6 @@
 {
   "$schema": "https://design-spells.hultsan20.workers.dev/spells.schema.json",
-  "supportAsOf": "2026-08-24",
+  "supportAsOf": "2026-12-25",
   "total": 154,
   "spells": [
     {
@@ -2360,16 +2360,17 @@
       "previewCss": "@supports selector(::scroll-marker) {\n  .carousel {\n    display: flex;\n    overflow-x: auto;\n    scroll-snap-type: x mandatory;\n    scroll-marker-group: after;\n  }\n\n  .carousel > .slide {\n    scroll-snap-align: center;\n    flex: 0 0 100%;\n  }\n\n  /* Automatically creates one button per slide */\n  .carousel > .slide::scroll-marker {\n    content: \"\";\n    inline-size: .6rem;\n    block-size: .6rem;\n    border-radius: 999px;\n    background: var(--color-text-muted);\n    margin: 0 .25rem;\n    transition: background 180ms ease, transform 180ms ease;\n  }\n\n  .carousel > .slide::scroll-marker:target-current {\n    background: var(--color-primary);\n    transform: scale(1.4);\n  }\n\n  /* Native scroll buttons */\n  .carousel::scroll-button(left),\n  .carousel::scroll-button(right) {\n    content: \"\";\n    inline-size: 44px;\n    block-size: 44px;\n    min-inline-size: 44px;\n    min-block-size: 44px;\n    border-radius: 999px;\n    background: var(--color-bg);\n    box-shadow: 0 4px 12px oklch(0 0 0 / .12);\n  }\n  .carousel::scroll-button(left)  { content: \"←\"; }\n  .carousel::scroll-button(right) { content: \"→\"; }\n}\n",
       "featureKeys": [
         "scroll-markers",
+        "target-current",
         "color-mix"
       ],
-      "feature": "::scroll-marker / ::scroll-button + color-mix() / oklch()",
+      "feature": "::scroll-marker / ::scroll-button + :target-current + color-mix() / oklch()",
       "browsers": {
         "chrome": "yes",
         "edge": "yes",
         "firefox": "no",
         "safari": "no"
       },
-      "supportNote": "Chromium-only carousel controls. Wrap them in @supports. color-mix() and oklch() are Baseline 2023.",
+      "supportNote": "Chromium-only carousel controls. Wrap them in @supports. Chrome/Edge 135+ only in stable browsers. Firefox and Safari do not support :target-current. color-mix() and oklch() are Baseline 2023.",
       "verification": {
         "support": "registry-estimate",
         "behavior": "not-individually-verified",

@@ -115,6 +115,18 @@ export interface Spell {
   supportNote: string;
   /** No support claim is a substitute for per-engine interaction/a11y testing. */
   verification: Verification;
+  /** Resolved shared custom properties from DOCUMENT_TOKENS required by this spell. */
+  resolvedTokens: Record<string, string>;
+  /** Sorted CSS custom properties referenced by this spell but not defined locally or in DOCUMENT_TOKENS. */
+  missingVariables: string[];
+  /** True when any resolved shared token uses light-dark() and needs color-scheme: light dark. */
+  requiresColorScheme: boolean;
+  /** Opt-in document-root CSS rules required for the spell (e.g. root scroll-state). */
+  rootPrerequisites: string[];
+  /** Document-level integration notes for effects that cannot be verified from a single snippet. */
+  documentNotes: string[];
+  /** Relative path to a required companion HTML document, or null when none is needed. */
+  companionHtmlPath: string | null;
 }
 
 export interface Catalogue {

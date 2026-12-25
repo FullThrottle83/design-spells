@@ -87,6 +87,11 @@ class McpServerTest(unittest.TestCase):
         tools = res["result"]["tools"]
         tool_names = [t["name"] for t in tools]
         self.assertEqual(tool_names, ["list_categories", "search_spells", "get_spell"])
+        get_spell_tool = next(t for t in tools if t["name"] == "get_spell")
+        self.assertEqual(
+            get_spell_tool["inputSchema"]["properties"]["includeBundle"]["type"],
+            "boolean",
+        )
 
     def test_tool_list_categories(self):
         self.init_server()
@@ -154,6 +159,81 @@ class McpServerTest(unittest.TestCase):
         self.assertEqual(data["previewEnvironment"], "shadow")
         self.assertEqual(data["verification"]["behavior"], "not-individually-verified")
         self.assertEqual(data["verification"]["accessibility"], "not-audited")
+        self.assertIsInstance(data["resolvedTokens"], dict)
+        self.assertIn("--color-surface", data["resolvedTokens"])
+        self.assertEqual(data["missingVariables"], ["--maximum", "--minimum", "--preferred"])
+        self.assertTrue(data["requiresColorScheme"])
+        self.assertEqual(data["rootPrerequisites"], [])
+        self.assertEqual(data["documentNotes"], [])
+        self.assertNotIn("integrationBundle", data)
+
+    def test_tool_get_spell_prerequisites_and_document_notes(self):
+        self.init_server()
+        for sid in ("ds-43", "ds-47"):
+            with self.subTest(spell=sid):
+                res = self.send_request("tools/call", {
+                    "name": "get_spell",
+                    "arguments": {"id": sid},
+                })
+                self.assertFalse(res["result"]["isError"])
+                data = json.loads(res["result"]["content"][0]["text"])
+                self.assertEqual(
+                    data["rootPrerequisites"],
+                    ["html { container-type: scroll-state; overflow: auto; }"],
+                )
+                self.assertEqual(data["documentNotes"], [])
+                self.assertIsNone(data["companionHtmlUrl"])
+
+        res_14 = self.send_request("tools/call", {
+            "name": "get_spell",
+            "arguments": {"id": "ds-14"},
+        })
+        self.assertFalse(res_14["result"]["isError"])
+        data_14 = json.loads(res_14["result"]["content"][0]["text"])
+        self.assertTrue(data_14["documentNotes"])
+        self.assertEqual(
+            data_14["companionHtmlUrl"],
+            "https://design-spells.hultsan20.workers.dev/download/ds-14-next.html",
+        )
+
+        res_143 = self.send_request("tools/call", {
+            "name": "get_spell",
+            "arguments": {"id": "ds-143"},
+        })
+        self.assertFalse(res_143["result"]["isError"])
+        data_143 = json.loads(res_143["result"]["content"][0]["text"])
+        self.assertTrue(data_143["documentNotes"])
+        self.assertIsNone(data_143["companionHtmlUrl"])
+
+    def test_tool_get_spell_include_bundle(self):
+        self.init_server()
+        res_true = self.send_request("tools/call", {
+            "name": "get_spell",
+            "arguments": {"id": "ds-43", "includeBundle": True},
+        })
+        self.assertFalse(res_true["result"]["isError"])
+        data_true = json.loads(res_true["result"]["content"][0]["text"])
+        expected_bundle = (ROOT / "public" / "bundle" / "ds-43.txt").read_text(encoding="utf-8")
+        self.assertEqual(data_true["integrationBundle"], expected_bundle)
+
+        res_false = self.send_request("tools/call", {
+            "name": "get_spell",
+            "arguments": {"id": "ds-43", "includeBundle": False},
+        })
+        self.assertFalse(res_false["result"]["isError"])
+        data_false = json.loads(res_false["result"]["content"][0]["text"])
+        self.assertNotIn("integrationBundle", data_false)
+
+    def test_tool_get_spell_invalid_include_bundle(self):
+        self.init_server()
+        for bad_value in ("true", 1, None, []):
+            with self.subTest(includeBundle=bad_value):
+                res = self.send_request("tools/call", {
+                    "name": "get_spell",
+                    "arguments": {"id": "ds-43", "includeBundle": bad_value},
+                })
+                self.assertIn("error", res)
+                self.assertEqual(res["error"]["code"], -32602)
 
     def test_tool_get_spell_missing_id(self):
         self.init_server()

@@ -92,11 +92,17 @@ def validate(instance, schema: dict, defs: dict, path: str = "$") -> None:
 
     if "type" in schema:
         expected = schema["type"]
-        py = JSON_TYPES[expected]
-        # bool is a subclass of int in Python; JSON does not agree.
-        if isinstance(instance, bool) and expected in {"integer", "number"}:
-            raise SchemaError(f"{path}: expected {expected}, got boolean")
-        if not isinstance(instance, py):
+        allowed = expected if isinstance(expected, list) else [expected]
+        matched = False
+        for kind in allowed:
+            py = JSON_TYPES[kind]
+            # bool is a subclass of int in Python; JSON does not agree.
+            if isinstance(instance, bool) and kind in {"integer", "number"}:
+                continue
+            if isinstance(instance, py):
+                matched = True
+                break
+        if not matched:
             raise SchemaError(f"{path}: expected {expected}, got {type(instance).__name__}")
 
     if "enum" in schema and instance not in schema["enum"]:
@@ -110,13 +116,16 @@ def validate(instance, schema: dict, defs: dict, path: str = "$") -> None:
             if key not in instance:
                 raise SchemaError(f"{path}: missing required property {key!r}")
         props = schema.get("properties", {})
-        if schema.get("additionalProperties") is False:
+        additional = schema.get("additionalProperties")
+        if additional is False:
             extra = set(instance) - set(props)
             if extra:
                 raise SchemaError(f"{path}: unexpected properties {sorted(extra)}")
         for key, value in instance.items():
             if key in props:
                 validate(value, props[key], defs, f"{path}.{key}")
+            elif isinstance(additional, dict):
+                validate(value, additional, defs, f"{path}.{key}")
 
     if isinstance(instance, list) and "items" in schema:
         for i, item in enumerate(instance):
@@ -341,6 +350,36 @@ class SpellInvariantTest(unittest.TestCase):
         self.assertEqual(
             unknown, [],
             f"categories missing from CAT_ORDER in scripts/build.py: {unknown}",
+        )
+
+    def test_dependency_metadata_invariants(self):
+        by_id = {s["id"]: s for s in self.spells}
+        shared_token_spells = [s["id"] for s in self.spells if s["resolvedTokens"]]
+        self.assertGreaterEqual(len(shared_token_spells), 119)
+        for spell in self.spells:
+            expected_scheme = any(
+                "light-dark(" in value for value in spell["resolvedTokens"].values()
+            )
+            self.assertEqual(spell["requiresColorScheme"], expected_scheme)
+            if spell["id"] in {"ds-43", "ds-47"}:
+                self.assertEqual(
+                    spell["rootPrerequisites"],
+                    ["html { container-type: scroll-state; overflow: auto; }"],
+                )
+            else:
+                self.assertEqual(spell["rootPrerequisites"], [])
+            if spell["id"] in {"ds-14", "ds-143"}:
+                self.assertTrue(spell["documentNotes"])
+            else:
+                self.assertEqual(spell["documentNotes"], [])
+            if spell["id"] == "ds-14":
+                self.assertEqual(spell["companionHtmlPath"], "/download/ds-14-next.html")
+            else:
+                self.assertIsNone(spell["companionHtmlPath"])
+        self.assertTrue(by_id["ds-147"]["resolvedTokens"])
+        self.assertEqual(
+            by_id["ds-147"]["missingVariables"],
+            ["--maximum", "--minimum", "--preferred"],
         )
 
 

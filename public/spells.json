@@ -41,7 +41,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-2",
@@ -81,7 +87,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-3",
@@ -121,7 +133,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-lg": "4px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-5",
@@ -161,7 +183,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-7",
@@ -201,7 +229,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-19",
@@ -241,7 +278,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-20",
@@ -281,7 +328,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-22",
@@ -321,7 +378,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-24",
@@ -361,7 +424,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-26",
@@ -401,7 +470,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-38",
@@ -441,7 +520,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-39",
@@ -481,7 +568,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-67",
@@ -522,7 +617,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-71",
@@ -563,7 +666,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-73",
@@ -604,7 +716,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-79",
@@ -647,7 +768,27 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--radius-lg": "4px",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-80",
@@ -688,7 +829,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-81",
@@ -729,7 +883,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-82",
@@ -769,7 +934,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-lg": "4px",
+        "--space-6": "1.5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-83",
@@ -809,7 +986,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-84",
@@ -849,7 +1039,21 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--space-1": ".25rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-88",
@@ -889,7 +1093,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--space-3": ".75rem",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-89",
@@ -933,7 +1148,28 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--radius-lg": "4px",
+        "--space-1": ".25rem",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-90",
@@ -974,7 +1210,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [
+        "--i"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-8",
@@ -1014,7 +1261,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-9",
@@ -1054,7 +1307,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-11",
@@ -1094,7 +1353,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-surface-dynamic": "light-dark(oklch(0.92 0.005 90), oklch(0.3 0.01 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-14",
@@ -1135,7 +1403,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [
+        "Document-level effect: cross-document view transitions require both linked HTML documents (use the runnable download and companionHtmlPath)."
+      ],
+      "companionHtmlPath": "/download/ds-14-next.html"
     },
     {
       "id": "ds-31",
@@ -1175,7 +1451,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-65",
@@ -1215,7 +1497,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-66",
@@ -1256,7 +1544,27 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-text-inverse": "light-dark(oklch(0.99 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))",
+        "--radius-md": "2px",
+        "--radius-lg": "4px",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-68",
@@ -1296,7 +1604,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-72",
@@ -1336,7 +1650,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-75",
@@ -1377,7 +1697,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))",
+        "--radius-md": "2px",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-91",
@@ -1417,7 +1749,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-lg": "4px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-92",
@@ -1457,7 +1797,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-93",
@@ -1499,7 +1847,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-md": "2px",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-17",
@@ -1540,7 +1898,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-30",
@@ -1581,7 +1948,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-36",
@@ -1621,7 +1997,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-43",
@@ -1662,7 +2046,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [
+        "html { container-type: scroll-state; overflow: auto; }"
+      ],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-44",
@@ -1738,7 +2130,16 @@
         ],
         "fallback": "Native sticky navigation remains usable without scroll-state; the progressive shadow stays absent. The sample is not a complete table of contents.",
         "accessibilityNotes": "Only visual sticky/shadow state was automatically checked with scripts disabled and reduced-motion preference. Keyboard-only scrolling, 200% text/400% zoom, NVDA, VoiceOver, contrast and complete motion review remain untested."
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-45",
@@ -1813,7 +2214,17 @@
         ],
         "fallback": "Firefox and WebKit retain native horizontal scroll snapping and readable cards; the unsupported spotlight enhancement stays absent.",
         "accessibilityNotes": "Hosted/downloaded sample adds a named focusable scroll region only. No complete production carousel controls or screen-reader announcements were reviewed. The original 220ms transition remains under reduced-motion preference; manual motion, keyboard, zoom and screen-reader audits are pending."
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-lg": "4px",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-46",
@@ -1889,7 +2300,13 @@
         ],
         "fallback": "Firefox and WebKit retain horizontal scrolling and readable labels; the unsupported hint stays hidden. The preview-only checkbox still changes content layout.",
         "accessibilityNotes": "Only the named focusable demo region, native checkbox state, overflow geometry and visual opacity were automatically tested; labels are not functional tabs. The original 180ms transition remains under reduced-motion preference. Manual keyboard, zoom and screen-reader audit is pending."
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-47",
@@ -1930,7 +2347,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [
+        "html { container-type: scroll-state; overflow: auto; }"
+      ],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-55",
@@ -1970,7 +2395,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-4": "1rem",
+        "--header-height": "3rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-69",
@@ -2013,7 +2447,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-12",
@@ -2053,7 +2495,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-15",
@@ -2093,7 +2543,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-27",
@@ -2133,7 +2589,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-33",
@@ -2173,7 +2637,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-37",
@@ -2213,7 +2683,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-md": "2px",
+        "--space-3": ".75rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-40",
@@ -2253,7 +2732,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-56",
@@ -2293,7 +2780,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-61",
@@ -2334,7 +2827,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-62",
@@ -2375,7 +2878,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-70",
@@ -2415,7 +2928,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-sm": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-77",
@@ -2458,7 +2983,24 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-lg": "4px",
+        "--space-1": ".25rem",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-18",
@@ -2498,7 +3040,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--radius-sm": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-34",
@@ -2538,7 +3090,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-48",
@@ -2579,7 +3139,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-error": "oklch(0.52 0.17 27)",
+        "--radius-sm": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-49",
@@ -2620,7 +3189,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-50",
@@ -2660,7 +3239,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-10",
@@ -2700,7 +3285,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-bonus",
@@ -2740,7 +3334,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-53",
@@ -2780,7 +3380,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-63",
@@ -2820,7 +3426,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-6",
@@ -2860,7 +3472,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-16",
@@ -2900,7 +3521,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-23",
@@ -2940,7 +3569,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-error": "oklch(0.52 0.17 27)",
+        "--color-success": "oklch(0.5 0.12 155)"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-28",
@@ -2980,7 +3618,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-32",
@@ -3020,7 +3666,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-54",
@@ -3061,7 +3713,22 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-57",
@@ -3101,7 +3768,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-error": "oklch(0.52 0.17 27)"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-76",
@@ -3141,7 +3816,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-85",
@@ -3181,7 +3867,25 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-md": "2px",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-6": "1.5rem",
+        "--header-height": "3rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-86",
@@ -3221,7 +3925,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-87",
@@ -3262,7 +3976,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-error": "oklch(0.52 0.17 27)",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-25",
@@ -3302,7 +4029,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-35",
@@ -3343,7 +4076,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-inverse": "light-dark(oklch(0.99 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--color-surface-dark": "light-dark(oklch(0.18 0.01 260), oklch(0.1 0.004 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-51",
@@ -3383,7 +4127,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-52",
@@ -3423,7 +4175,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-58",
@@ -3463,7 +4223,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-64",
@@ -3503,7 +4272,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-74",
@@ -3543,7 +4320,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-78",
@@ -3583,7 +4366,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-13",
@@ -3623,7 +4412,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-lg": "4px",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-21",
@@ -3663,7 +4462,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-29",
@@ -3703,7 +4510,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-59",
@@ -3743,7 +4556,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px",
+        "--space-4": "1rem",
+        "--space-8": "2rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-60",
@@ -3783,7 +4608,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--radius-sm": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-41",
@@ -3823,7 +4657,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-94",
@@ -3864,7 +4704,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-95",
@@ -3904,7 +4756,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [
+        "--v"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-96",
@@ -3944,7 +4806,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-97",
@@ -3987,7 +4859,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-98",
@@ -4030,7 +4914,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-sm": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-99",
@@ -4070,7 +4966,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-100",
@@ -4110,7 +5017,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-101",
@@ -4150,7 +5065,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-102",
@@ -4191,7 +5112,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-103",
@@ -4231,7 +5165,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [
+        "--chip-bg"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-104",
@@ -4271,7 +5217,21 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-inverse": "light-dark(oklch(0.99 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--color-surface-dark": "light-dark(oklch(0.18 0.01 260), oklch(0.1 0.004 260))",
+        "--radius-md": "2px",
+        "--space-4": "1rem",
+        "--space-6": "1.5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-105",
@@ -4311,7 +5271,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-106",
@@ -4355,7 +5324,26 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-sm": "2px",
+        "--radius-lg": "4px",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-5": "1.25rem",
+        "--space-6": "1.5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-107",
@@ -4396,7 +5384,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-108",
@@ -4436,7 +5430,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-109",
@@ -4478,7 +5482,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-110",
@@ -4519,7 +5529,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-111",
@@ -4559,7 +5577,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [
+        "--kpi"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-112",
@@ -4600,7 +5629,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-113",
@@ -4640,7 +5678,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-114",
@@ -4681,7 +5727,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-115",
@@ -4722,7 +5777,21 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px",
+        "--space-3": ".75rem",
+        "--space-4": "1rem",
+        "--space-6": "1.5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-116",
@@ -4762,7 +5831,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-117",
@@ -4805,7 +5884,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-118",
@@ -4847,7 +5939,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-119",
@@ -4887,7 +5988,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-120",
@@ -4927,7 +6039,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-121",
@@ -4968,7 +6091,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-error": "oklch(0.52 0.17 27)"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-122",
@@ -5008,7 +6139,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--space-2": ".5rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-123",
@@ -5048,7 +6192,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [
+        "--val"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-124",
@@ -5088,7 +6243,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-125",
@@ -5128,7 +6292,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-126",
@@ -5168,7 +6340,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-127",
@@ -5211,7 +6392,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px",
+        "--space-1": ".25rem",
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-128",
@@ -5251,7 +6444,20 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-error": "oklch(0.52 0.17 27)",
+        "--color-success": "oklch(0.5 0.12 155)",
+        "--radius-md": "2px",
+        "--space-2": ".5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-129",
@@ -5292,7 +6498,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-130",
@@ -5332,7 +6547,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-131",
@@ -5374,7 +6598,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-132",
@@ -5414,7 +6648,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-133",
@@ -5455,7 +6698,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-134",
@@ -5495,7 +6747,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-135",
@@ -5535,7 +6795,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-136",
@@ -5575,7 +6841,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-137",
@@ -5615,7 +6893,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-138",
@@ -5655,7 +6941,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-139",
@@ -5695,7 +6989,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-lg": "4px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-140",
@@ -5735,7 +7037,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--radius-lg": "4px",
+        "--space-8": "2rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-141",
@@ -5775,7 +7088,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-142",
@@ -5818,7 +7142,28 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-text-inverse": "light-dark(oklch(0.99 0.002 90), oklch(0.14 0.005 260))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))",
+        "--radius-sm": "2px",
+        "--radius-md": "2px",
+        "--space-1": ".25rem",
+        "--space-2": ".5rem",
+        "--space-3": ".75rem",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-143",
@@ -5858,7 +7203,15 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [
+        "Document-level effect: print styles apply only in print media; inspect via browser Print preview or the runnable download."
+      ],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-144",
@@ -5898,7 +7251,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-145",
@@ -5939,7 +7298,13 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {},
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-146",
@@ -5980,7 +7345,16 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--radius-lg": "4px",
+        "--space-6": "1.5rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": false,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-147",
@@ -6020,7 +7394,22 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [
+        "--maximum",
+        "--minimum",
+        "--preferred"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-148",
@@ -6060,7 +7449,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--color-accent": "light-dark(oklch(0.62 0.22 38), oklch(0.68 0.19 38))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-149",
@@ -6101,7 +7500,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-150",
@@ -6141,7 +7551,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-151",
@@ -6181,7 +7601,17 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-bg": "light-dark(oklch(0.985 0.002 90), oklch(0.14 0.005 260))",
+        "--color-text-inverse": "light-dark(oklch(0.99 0.002 90), oklch(0.14 0.005 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-152",
@@ -6221,7 +7651,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--color-surface-dynamic": "light-dark(oklch(0.92 0.005 90), oklch(0.3 0.01 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-153",
@@ -6261,7 +7702,18 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-154",
@@ -6301,7 +7753,19 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--radius-md": "2px",
+        "--space-4": "1rem"
+      },
+      "missingVariables": [],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     },
     {
       "id": "ds-155",
@@ -6342,7 +7806,22 @@
         "behavior": "not-individually-verified",
         "accessibility": "not-audited",
         "sources": []
-      }
+      },
+      "resolvedTokens": {
+        "--color-primary": "light-dark(oklch(0.18 0.01 260), oklch(0.96 0.002 90))",
+        "--color-text-muted": "light-dark(oklch(0.545 0.012 260), oklch(0.62 0.008 90))",
+        "--color-border": "light-dark(oklch(0.92 0.005 90), oklch(0.24 0.008 260))",
+        "--color-surface": "light-dark(oklch(0.995 0.001 90), oklch(0.18 0.006 260))",
+        "--color-surface-offset": "light-dark(oklch(0.963 0.004 90), oklch(0.16 0.005 260))",
+        "--radius-md": "2px"
+      },
+      "missingVariables": [
+        "--step"
+      ],
+      "requiresColorScheme": true,
+      "rootPrerequisites": [],
+      "documentNotes": [],
+      "companionHtmlPath": null
     }
   ]
 }

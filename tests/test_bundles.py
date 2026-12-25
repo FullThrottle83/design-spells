@@ -6,7 +6,13 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from scripts.build import DOCUMENT_TOKENS
-from scripts.build_bundle import render_bundle, resolve_tokens
+from scripts.build_bundle import (
+    DOCUMENT_EFFECT_IDS,
+    ROOT_SCROLL_IDS,
+    ROOT_SCROLL_RULE,
+    render_bundle,
+    resolve_tokens,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGUE = json.loads((ROOT / "public" / "spells.json").read_text(encoding="utf-8"))
@@ -100,6 +106,30 @@ class IntegrationBundleTest(unittest.TestCase):
         self.assertIn("html { container-type: scroll-state; overflow: auto; }", scroll)
         self.assertIn("needs both linked HTML documents", transition)
         self.assertNotIn("--space-8:", first)
+
+    def test_spells_json_dependency_metadata_matches_bundle_resolver(self):
+        for spell in CATALOGUE["spells"]:
+            sid = spell["id"]
+            with self.subTest(spell=sid):
+                authored = str(spell.get("html") or "").strip()
+                markup = authored or str(spell.get("previewHtml") or "").strip()
+                selected, missing = resolve_tokens(
+                    str(spell.get("css") or "").strip(), markup, DOCUMENT_TOKENS
+                )
+                self.assertEqual(spell["resolvedTokens"], selected)
+                self.assertEqual(spell["missingVariables"], missing)
+                self.assertEqual(
+                    spell["requiresColorScheme"],
+                    any("light-dark(" in v for v in selected.values()),
+                )
+                if sid in ROOT_SCROLL_IDS:
+                    self.assertEqual(spell["rootPrerequisites"], [ROOT_SCROLL_RULE])
+                else:
+                    self.assertEqual(spell["rootPrerequisites"], [])
+                if sid in DOCUMENT_EFFECT_IDS:
+                    self.assertTrue(spell["documentNotes"])
+                else:
+                    self.assertEqual(spell["documentNotes"], [])
 
 
 if __name__ == "__main__":
